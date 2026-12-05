@@ -12,12 +12,6 @@ module "eks" {
   # AWS automatically selects AL2023 for Kubernetes 1.30+
   # when ami_type is not specified.
 
-
-  #eks_managed_node_group_defaults = {
-    #ami_type = "AL2_x86_64"
-
-  #}
-
   eks_managed_node_groups = {
     one = {
       name = "node-group-1"
